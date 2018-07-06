@@ -15,3 +15,6 @@
 * Окна: двойной стеклопакет (см. [Калькулятор расхода газа](http://avtonomnaya-gazifikatsiya.ru/avtonomnoe-gazosnabzhenie/chastnaja-gazifikacija/rashod-gaza))
 * Фундамент бетонный;
 * Почва не болотистая.
+
+https://realty.mail.ru/news/47625/zachem_v_hrushhevkah_delali_okno_mezhdu_vannoj_i_kuhnej/
+Люди, которые знают, насколько солнечный свет важен, чтобы обеззараживать воздух, в наших широтах предпочитают покупать квартиры с солнечной южной или юго-западной стороны», — добавляет специалист.
