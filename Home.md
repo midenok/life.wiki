@@ -20,8 +20,10 @@
 https://realty.mail.ru/news/47625/zachem_v_hrushhevkah_delali_okno_mezhdu_vannoj_i_kuhnej/
 Люди, которые знают, насколько солнечный свет важен, чтобы обеззараживать воздух, в наших широтах предпочитают покупать квартиры с солнечной южной или юго-западной стороны», — добавляет специалист.
 
-## Стены
+#### Стены
 Газобетон 375мм плотностью D400, с кладкой на клей-пену ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=7m42s)).
+#### Крыша
+Утеплитель PIR ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=12m9s)).
 
 ## Links
 * [Что такое терморазрыв](http://gearmix.ru/archives/28340)
