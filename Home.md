@@ -22,6 +22,8 @@ https://realty.mail.ru/news/47625/zachem_v_hrushhevkah_delali_okno_mezhdu_vannoj
 
 #### Стены
 Газобетон 375мм плотностью D400, с кладкой на клей-пену ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=7m42s)).
+D400 теплее, чем D500.
+
 #### Крыша
 Утеплитель PIR ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=12m9s)).
 
