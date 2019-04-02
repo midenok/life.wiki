@@ -1,3 +1,4 @@
+```
 Initial conditions:
 T1 LEV is 122
 T1, T2, T3 disabled
@@ -15,4 +16,4 @@ T4 arp range is 1
 6.1-4 inc FLTR sustain to 83
 7.2 dec FLTR sustain to 77
 7.3 unmute T1
-
+```
