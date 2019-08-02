@@ -36,5 +36,8 @@ D400 теплее, чем D500.
 
 Источник: http://okanalizacii.ru/truby/montazh/diametr-truby-dlya-vodoprovoda.html#i-2
 
+#### Скважина
+Только артезианская, песчаная не вариант. Абиссинка (колодец) тем более.
+
 ## Links
 * [Что такое терморазрыв](http://gearmix.ru/archives/28340)
