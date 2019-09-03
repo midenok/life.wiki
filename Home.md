@@ -33,6 +33,8 @@ http://naveka.org/kalkulyator_cokolya/
 
 https://www.fundament-spb.su/raschet-cokolnogo-etazha
 
+Утеплённая плита.
+
 #### Стены
 Газобетон 375мм плотностью D400, с кладкой на клей-пену ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=7m42s)).
 D400 теплее, чем D500.
