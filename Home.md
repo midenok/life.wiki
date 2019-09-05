@@ -39,6 +39,10 @@ https://www.fundament-spb.su/raschet-cokolnogo-etazha
 
 https://www.youtube.com/watch?v=6WwOzdFz924&t=535s
 
+Приямок:
+
+https://www.youtube.com/watch?v=3T-acT1sxX0&t=615s
+
 #### Стены
 Газобетон 375мм плотностью D400, с кладкой на клей-пену ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=7m42s)).
 D400 теплее, чем D500.
