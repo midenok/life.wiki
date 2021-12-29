@@ -47,6 +47,8 @@ https://www.youtube.com/watch?v=3T-acT1sxX0&t=615s
 Газобетон 375мм плотностью D400, с кладкой на клей-пену ([link](http://www.youtube.com/watch?v=WDEV4G2Wbi4&t=7m42s)).
 D400 теплее, чем D500.
 
+Пеноплекс 100мм -- [на 37% меньше пеллет|https://www.youtube.com/watch?v=AAw1PsGLNP0&t=165s]
+
 Внутренние перегородки из полнотелого кирпича ([link](https://www.youtube.com/watch?v=K-SwdEMvAHw&t=2820s)).
 
 #### Крыша
