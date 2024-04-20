@@ -25,3 +25,5 @@ http://akvamirspb.ru/shlangi-i-soediniteli/pishevie/cristallo-al.html
 | 17 kg | 20 kg |
 | 1 | 5 |
 | 17 l/1,5 bar INOX | 20 l/1,5 bar INOX |
+
+О мембранах бутилкаучук vs ЭПДМ vs натуральная: https://bouw.ru/article/printsip-raboti-gidroakkumulyatora
