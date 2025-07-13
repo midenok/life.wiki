@@ -1,8 +1,10 @@
 Шланг на погружном насосе
 
-Шланг Cristallo AL 32x42
+Шланг Cristallo AL 32x42 (ДУ 1 1/4")
 
 http://akvamirspb.ru/shlangi-i-soediniteli/pishevie/cristallo-al.html
+
+До бани ПНД 32 (ДУ 25 = 1")
 
 [Размеры](https://docs.google.com/spreadsheets/d/1sA8ixmthDV0QKUSoY8GBQY-LQW7pnnf8-n5zhdRUOwM/edit#gid=0)
 
